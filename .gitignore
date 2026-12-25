@@ -1,0 +1,15 @@
+node_modules/
+__pycache__/
+*.pyc
+build/
+dist/
+staging/
+*.spec
+*.lnk
+config.json
+tasks.json
+cookies.txt
+*cookies*.txt
+*.log
+.DS_Store
+Thumbs.db
